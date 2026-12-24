@@ -85,6 +85,10 @@ public class CameraController : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale == 0f)
+        {
+            return;
+        }
         // Switch camera modes
         if (Input.GetKeyDown(switchModeKey))
         {
@@ -390,14 +394,15 @@ public class CameraController : MonoBehaviour
 
     private IEnumerator CameraFlashEffect()
     {
-        // Enable the light source
+        if (Time.timeScale == 0f)
+            yield break;
+
         cameraFlashLight.intensity = flashIntensity;
+
         CapturePhoto();
 
-        // Wait for the flash duration
-        yield return new WaitForSeconds(flashDuration);
+        yield return new WaitForSecondsRealtime(flashDuration);
 
-        // Disable the light source
         cameraFlashLight.intensity = 0f;
     }
 

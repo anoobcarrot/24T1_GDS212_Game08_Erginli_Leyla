@@ -1637,36 +1637,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 32572800418950919, guid: 984b579002742472aa8124f5aad1fae2,
-        type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 32572800418950919, guid: 984b579002742472aa8124f5aad1fae2,
-        type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 60
-      objectReference: {fileID: 0}
-    - target: {fileID: 1424808351104585037, guid: 984b579002742472aa8124f5aad1fae2,
-        type: 3}
-      propertyPath: m_Type
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1424808351104585037, guid: 984b579002742472aa8124f5aad1fae2,
-        type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
     - target: {fileID: 3119935094824554376, guid: 984b579002742472aa8124f5aad1fae2,
         type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 505618693}
-    - target: {fileID: 3891255168313586653, guid: 984b579002742472aa8124f5aad1fae2,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 4037083579642614363, guid: 984b579002742472aa8124f5aad1fae2,
         type: 3}
       propertyPath: m_Pivot.x
